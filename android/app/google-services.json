@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1049930629071",
+    "project_id": "yetanother-notesapp",
+    "storage_bucket": "yetanother-notesapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049930629071:android:35af6dd5bef7b527715cba",
+        "android_client_info": {
+          "package_name": "com.kayspace.yetanothernotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCthm27K2-OwddJ_NowItH9DXCPRCOqqBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
