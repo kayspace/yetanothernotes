@@ -50,8 +50,8 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCthm27K2-OwddJ_NowItH9DXCPRCOqqBE',
-    appId: '1:1049930629071:android:35af6dd5bef7b527715cba',
+    apiKey: 'AIzaSyB3LA_Ct8a87iOOH8LS_KZHo8tDuOrR2H0',
+    appId: '1:1049930629071:android:cd2bdce7f143dbef715cba',
     messagingSenderId: '1049930629071',
     projectId: 'yetanother-notesapp',
     storageBucket: 'yetanother-notesapp.firebasestorage.app',

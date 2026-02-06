@@ -7,7 +7,7 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1049930629071:android:35af6dd5bef7b527715cba",
+        "mobilesdk_app_id": "1:1049930629071:android:cd2bdce7f143dbef715cba",
         "android_client_info": {
           "package_name": "com.kayspace.yetanothernotes"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCthm27K2-OwddJ_NowItH9DXCPRCOqqBE"
+          "current_key": "AIzaSyB3LA_Ct8a87iOOH8LS_KZHo8tDuOrR2H0"
         }
       ],
       "services": {
